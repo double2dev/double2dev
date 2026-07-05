@@ -1,16 +1,23 @@
-## Hi there 👋
+### Hi there 👋, I'm Double2! 
 
-<!--
-**double2dev/double2dev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm an indie developer passionate about building simple, beautiful, and highly functional tools for creators and professionals. Welcome to my GitHub profile!
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+#### 🚀 Apps & Projects I'm Building
+
+* 🎨 **[PindouAI (拼豆/像素画生成器)](https://pindouai.app)** 
+  A comprehensive web application for generating high-quality Perler beads and pixel art patterns from any image. Features an intelligent color mapping engine, community gallery, and cloud sync.
+
+* 🎙️ **[FreeAudioToText (免费语音转文字)](https://freeaudiototext.com)** 
+  A fast, privacy-focused, and 100% free AI-powered audio transcription tool. Extract text from audio files seamlessly.
+
+#### 🌟 Open Source
+
+* 📱 **[PindouAI WeChat Mini-Program](https://github.com/double2dev/pindouai)**
+  The lightweight, open-source mini-program version of PindouAI. Converts images into standard Perler bead grids directly on your phone.
+
+---
+
+#### 📫 How to reach me
+* **Email:** [d2@fanqiang.me](mailto:d2@fanqiang.me)
