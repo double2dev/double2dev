@@ -25,5 +25,8 @@ I'm an indie developer passionate about building simple, beautiful, and highly f
 
 ---
 
-#### 📫 How to reach me
+#### 📫 Connect with me
 * **Email:** [d2@fanqiang.me](mailto:d2@fanqiang.me)
+* **X (Twitter):** [@zhuici](https://x.com/zhuici)
+* **Blog:** [Double2's Hatena Blog](https://double2.hatenablog.com)
+* **Bluesky:** [@devdouble2.bsky.social](https://bsky.app/profile/devdouble2.bsky.social)
