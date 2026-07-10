@@ -4,6 +4,12 @@ I'm an indie developer passionate about building simple, beautiful, and highly f
 
 ---
 
+#### ✍️ Writing
+* 🗞️ **[Follow my journey on Substack](https://devdouble2.substack.com)**
+  Sharing insights into indie development, building in public, and updates on my current projects.
+
+---
+
 #### 🚀 Apps & Projects I'm Building
 
 * 🎨 **[PindouAI (拼豆/像素画生成器)](https://pindouai.app)** 
