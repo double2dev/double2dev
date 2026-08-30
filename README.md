@@ -5,8 +5,15 @@ I'm an indie developer passionate about building simple, beautiful, and highly f
 ---
 
 #### ✍️ Writing
+
 * 🗞️ **[Follow my journey on Substack](https://devdouble2.substack.com)**
   Sharing insights into indie development, building in public, and updates on my current projects.
+
+* 👨‍💻 **[Read my tech articles on Dev.to](https://dev.to/fatt)**
+  Practical guides, API integrations, and developer insights.
+
+* 🚀 **[Explore my engineering blog on Hashnode](https://precision.hashnode.dev)**
+  Deep dives into architecture, Dockerization, and building privacy-first AI tools.
 
 ---
 
