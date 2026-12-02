@@ -5,6 +5,8 @@ I'm an indie developer passionate about building simple, beautiful, and highly f
 ---
 
 #### ✍️ Writing
+* 🐻 **[Read my personal blog on Bear Blog](https://double2.bearblog.dev)**
+  Minimalist notes on indie hacking, web tools, SEO growth, and building simple software.
 
 * 🗞️ **[Follow my journey on Substack](https://devdouble2.substack.com)**
   Sharing insights into indie development, building in public, and updates on my current projects.
